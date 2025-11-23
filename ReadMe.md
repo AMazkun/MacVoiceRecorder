@@ -3,7 +3,7 @@
 A modern, native macOS audio recording application built with SwiftUI and following MVVM architecture. Record from multiple audio sources with real-time visualization and intuitive management.
 
 ![macOS 12.0+](https://img.shields.io/badge/macOS-12.0%2B-blue)
-![Swift 5.9+](https://img.shields.io/badge/Swift-5.9%2B-orange)
+![Swift 5.9+](https://img.shields.io/badge/Swift-6.0%2B-orange)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-3.0-green)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
